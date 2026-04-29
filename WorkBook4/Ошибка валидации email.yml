@@ -1,0 +1,15 @@
+info:
+  name: Ошибка валидации email
+  type: http
+  seq: 14
+
+http:
+  method: POST
+  url: "{{base_url}}/users/register"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
